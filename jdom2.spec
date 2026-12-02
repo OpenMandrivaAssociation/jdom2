@@ -1,9 +1,9 @@
 Name:           jdom2
 Version:        2.0.6.1
-Release:        1
+Release:        2
 Summary:        Java manipulation of XML made easy
 License:        Saxpath
-URL:            http://www.jdom.org/
+URL:            https://www.jdom.org/
 BuildArch:      noarch
 
 # ./generate-tarball.sh
